@@ -4,26 +4,14 @@ public static class Day3
 {
     public static void Do()
     {
-        Console.WriteLine(CountSquares(ReadInput("input")));
-        Console.WriteLine(CountSquares(ReadInput("input2")));
-        Console.WriteLine(CountSquares(ReadInput("input3")));
-        Console.WriteLine(CountSquares(ReadInput("input4")));
-        Console.WriteLine(CountSquares(ReadInput("input5")));
+        Console.WriteLine(CountSquares(Day3Shared.ReadInput("input")));
+        Console.WriteLine(CountSquares(Day3Shared.ReadInput("input2")));
+        Console.WriteLine(CountSquares(Day3Shared.ReadInput("input3")));
+        Console.WriteLine(CountSquares(Day3Shared.ReadInput("input4")));
+        Console.WriteLine(CountSquares(Day3Shared.ReadInput("input5")));
     }
 
-    public static bool[,] ReadInput(string inputFile)
-    {
-        var lines = File.ReadAllLines(inputFile);
-        var ret = new bool[lines.Length, lines[0].Length];
-        for (int y = 0; y < lines.Length; y++)
-        {
-            for (int x = 0; x < lines[y].Length; x++)
-            {
-                ret[y,x] = lines[y][x] == '#';
-            }
-        }
-        return ret;
-    }
+    
 
     public static int CountSquares(bool[,] map)
     {
