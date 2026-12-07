@@ -21,7 +21,7 @@
     <ProjectReference Include="..\Day12\Day12.csproj" />
     <ProjectReference Include="..\Day14\Day14.csproj" />
     <ProjectReference Include="..\Day23\Day23.csproj" />
-    <ProjectReference Include="..\Shared\Shared.csproj" />
+    <ProjectReference Include="..\..\Shared\Shared.csproj" />
   </ItemGroup>
 
   <ItemGroup>

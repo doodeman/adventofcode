@@ -1,0 +1,28 @@
+<Solution>
+  <Folder Name="/Shared/">
+    <Project Path="Shared/Shared.csproj" />
+  </Folder>
+  <Folder Name="/2024/">
+    <Project Path="2024/AOCTests/AOCTests.csproj" />
+    <Project Path="2024/day4/day4.csproj" />
+    <Project Path="2024/day5/day5.csproj" />
+    <Project Path="2024/Day6/Day6.csproj" />
+    <Project Path="2024/Day7/Day7.csproj" />
+    <Project Path="2024/Day9/Day9.csproj" />
+    <Project Path="2024/Day10/Day10.csproj" />
+    <Project Path="2024/Day11/Day11.csproj" />
+    <Project Path="2024/Day12/Day12.csproj" />
+    <Project Path="2024/Day13/Day13.csproj" />
+    <Project Path="2024/Day14/Day14.csproj" />
+    <Project Path="2024/Day15/Day15.csproj" />
+    <Project Path="2024/Day16/Day16.csproj" />
+    <Project Path="2024/Day19/Day19.csproj" />
+    <Project Path="2024/Day23/Day23.csproj" />
+  </Folder>
+  <Folder Name="/2026/">
+    <Project Path="2026/AOCTests/AOCTests.csproj" />
+    <Project Path="2026/Day1/Day1.csproj" />
+    <Project Path="2026/Day2/Day2.csproj" />
+    <Project Path="2026/Day3/Day3.csproj" />
+  </Folder>
+</Solution>

@@ -1,5 +1,0 @@
-<Solution>
-  <Project Path="AOCTests/AOCTests.csproj" />
-  <Project Path="Day1/Day1.csproj" />
-  <Project Path="Day2/Day2.csproj" />
-</Solution>
