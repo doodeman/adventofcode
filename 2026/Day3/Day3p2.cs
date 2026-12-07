@@ -37,6 +37,7 @@ public static class Day3p2
                     int x4 = x3 - deltaX;
                     int y4 = y3 - deltaY;
 
+                    //out of bounds check 
                     if (x3 < 0 || x3 > map.GetLength(0) - 1 ||
                         y3 < 0 || y3 > map.GetLength(1) - 1 ||
                         x4 < 0 || x4 > map.GetLength(0) - 1 ||
@@ -47,6 +48,7 @@ public static class Day3p2
 
                     if (map[y3, x3] && map[y4, x4])
                     {
+                        //check if we already found this square
                         List<(int, int)> candidate = new List<(int, int)>();
                         candidate.Add((x1, y1));
                         candidate.Add((x2, y2));
