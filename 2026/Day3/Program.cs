@@ -1,1 +1,1 @@
-﻿Console.WriteLine("Hello, World!");
+﻿Day3.Day3.Do();
